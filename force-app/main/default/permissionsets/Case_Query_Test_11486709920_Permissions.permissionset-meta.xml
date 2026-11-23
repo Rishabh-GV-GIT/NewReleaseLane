@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Allows custom permissions for Agentforce Agent : Case_Query_Test_1&apos;s agent user : case_query_test_1@00dgk00000t7sao1831914421.ext.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Case_Query_Test_11486709920 Permissions</label>
+    <license>Einstein Agent</license>
+</PermissionSet>

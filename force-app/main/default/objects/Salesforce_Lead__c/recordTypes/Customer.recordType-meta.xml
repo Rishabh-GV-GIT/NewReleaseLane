@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer</fullName>
+    <active>true</active>
+    <label>Customer</label>
+    <picklistValues>
+        <picklist>Team_Size__c</picklist>
+        <values>
+            <fullName>%3E1000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>1-5</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>101-200</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>201-1000</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>21-100</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6-20</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Lets DumpIt keep DumpIt IDs on the records it creates. Users without it who copy a record get a fresh ID. Managed by DumpIt.</description>
+    <isLicensed>false</isLicensed>
+    <label>DumpIt Manage Data IDs</label>
+</CustomPermission>
