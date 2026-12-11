@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Summary__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISPICKVAL(Customer_Tier__c, &quot;Platinum&quot;), &quot;★ &quot; &amp; Name, Name) &amp; &quot; (&quot; &amp; TEXT(Health_Score__c) &amp; &quot;/100) - &quot; &amp;
+IF(Is_Strategic__c, &quot;Strategic&quot;, &quot;Standard&quot;)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Account Summary</label>
+    <required>false</required>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
